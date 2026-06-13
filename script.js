@@ -19,7 +19,7 @@ const BODAS_NAMORO = {
 };
 
 const DAY_IN_MS = 24 * 60 * 60 * 1000;
-const UPCOMING_COUNT = 5;
+const UPCOMING_COUNT = 4;
 
 function parseLocalDate(dateString) {
   const [year, month, day] = dateString.split("-").map(Number);

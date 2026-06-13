@@ -18,119 +18,106 @@
     <div class="grain" aria-hidden="true"></div>
 
     <main class="page-shell">
-      <header class="hero">
-        <div class="hero-copy reveal" style="--delay: 0s">
-          <p class="eyebrow">Desde 19 de julho de 2023</p>
-          <h1>
-            O tempo passa.
-            <span>O nosso amor fica.</span>
-          </h1>
-          <p class="hero-text">
-            Cada dia ao seu lado virou parte da minha história favorita.
-            Este cantinho existe para lembrar o quanto já vivemos e tudo o
-            que ainda vamos celebrar.
-          </p>
-
-          <div class="couple-signature" aria-label="Nome do casal">
-            <span class="signature-line" aria-hidden="true"></span>
-            <strong id="couple-name">Nós dois</strong>
-          </div>
+      <header class="topbar reveal" style="--delay: 0s">
+        <p>Desde 19 de julho de 2023</p>
+        <div class="couple-signature" aria-label="Nome do casal">
+          <span aria-hidden="true"></span>
+          <strong id="couple-name">Nós dois</strong>
         </div>
-
-        <section
-          class="time-card glass-card reveal"
-          style="--delay: 0.12s"
-          aria-labelledby="time-title"
-        >
-          <div class="card-heading">
-            <p class="card-kicker">Nosso tempo juntos</p>
-            <span class="status-dot" aria-hidden="true"></span>
-          </div>
-          <h2 id="time-title" class="sr-only">Tempo de relacionamento</h2>
-
-          <div class="time-grid" aria-live="polite">
-            <div>
-              <strong id="years-together">0</strong>
-              <span id="years-label">anos</span>
-            </div>
-            <div>
-              <strong id="months-together">0</strong>
-              <span id="months-label">meses</span>
-            </div>
-            <div>
-              <strong id="days-together">0</strong>
-              <span id="days-label">dias</span>
-            </div>
-          </div>
-
-          <div class="total-days">
-            <span>Ao todo, já são</span>
-            <strong><span id="total-days">0</span> dias escolhendo um ao outro.</strong>
-          </div>
-
-          <div class="heart-mark" aria-hidden="true">
-            <span></span>
-          </div>
-        </section>
       </header>
 
-      <section class="milestone-grid" aria-label="Próxima celebração">
-        <article class="milestone-copy reveal" style="--delay: 0.2s">
-          <p class="eyebrow" id="boda-status">Próxima boda</p>
-          <h2 id="boda-name">Carregando nossa próxima celebração...</h2>
-          <p id="boda-description">
-            O calendário está preparando mais um capítulo para nós.
-          </p>
-
-          <div class="anniversary-date">
-            <span id="next-anniversary-date">19 de julho</span>
-            <span class="date-divider" aria-hidden="true"></span>
-            <span id="anniversary-years">Nosso próximo aniversário</span>
+      <div class="dashboard">
+        <section class="hero-panel" aria-labelledby="main-title">
+          <div class="hero-copy reveal" style="--delay: 0.06s">
+            <p class="eyebrow">Nossa história em tempo real</p>
+            <h1 id="main-title">
+              O tempo passa.
+              <span>O nosso amor fica.</span>
+            </h1>
+            <p class="hero-text">
+              Cada dia ao seu lado virou parte da minha história favorita.
+            </p>
           </div>
-        </article>
 
-        <article class="countdown-card glass-card reveal" style="--delay: 0.28s">
-          <p class="card-kicker">Contagem regressiva</p>
-          <div class="countdown-number">
-            <strong id="days-until">0</strong>
-            <span id="countdown-label">dias</span>
-          </div>
-          <p id="countdown-copy">até o próximo 19 de julho</p>
-          <div class="progress-track" aria-hidden="true">
-            <span id="year-progress"></span>
-          </div>
-        </article>
-      </section>
+          <article
+            class="time-card glass-card reveal"
+            style="--delay: 0.12s"
+            aria-labelledby="time-title"
+          >
+            <div class="card-heading">
+              <p class="card-kicker">Nosso tempo juntos</p>
+              <span class="status-dot" aria-hidden="true"></span>
+            </div>
+            <h2 id="time-title" class="sr-only">Tempo de relacionamento</h2>
 
-      <aside id="special-message" class="special-message glass-card" hidden>
-        <div class="special-symbol" aria-hidden="true">
-          <span></span>
-        </div>
-        <div>
-          <p class="eyebrow">19 de julho</p>
-          <h2>Hoje é o nosso dia.</h2>
-          <p>
-            Feliz aniversário para nós. Que esta data continue encontrando
-            nossos corações juntos, leves e cheios de planos.
-          </p>
-        </div>
-      </aside>
+            <div class="time-grid" aria-live="polite">
+              <div>
+                <strong id="years-together">0</strong>
+                <span id="years-label">anos</span>
+              </div>
+              <div>
+                <strong id="months-together">0</strong>
+                <span id="months-label">meses</span>
+              </div>
+              <div>
+                <strong id="days-together">0</strong>
+                <span id="days-label">dias</span>
+              </div>
+            </div>
 
-      <section class="timeline-section">
-        <div class="section-heading reveal" style="--delay: 0.08s">
-          <div>
-            <p class="eyebrow">Próximos capítulos</p>
-            <h2>Datas que ainda vamos celebrar</h2>
-          </div>
-          <p>
-            Uma pequena prévia das bodas e aniversários que esperam por nós.
-          </p>
-        </div>
+            <p class="total-days">
+              <strong id="total-days">0</strong>
+              <span>dias escolhendo um ao outro</span>
+            </p>
+          </article>
+        </section>
 
-        <ol id="upcoming-list" class="timeline-list" aria-live="polite"></ol>
-      </section>
+        <section class="details-panel" aria-label="Celebrações">
+          <article class="boda-card glass-card reveal" style="--delay: 0.18s">
+            <div class="boda-copy">
+              <p class="eyebrow" id="boda-status">Próxima boda</p>
+              <h2 id="boda-name">Carregando nossa próxima celebração...</h2>
+              <p id="boda-description">
+                O calendário está preparando mais um capítulo para nós.
+              </p>
+              <aside id="special-message" class="special-message" hidden>
+                <strong>Hoje é o nosso dia.</strong>
+                <span>Feliz aniversário para nós e para a história que construímos.</span>
+              </aside>
+              <div class="anniversary-date">
+                <span id="next-anniversary-date">19 de julho</span>
+                <span class="date-divider" aria-hidden="true"></span>
+                <span id="anniversary-years">Próximo aniversário</span>
+              </div>
+            </div>
 
-      <footer>
+            <div class="countdown">
+              <p class="card-kicker">Faltam</p>
+              <div class="countdown-number">
+                <strong id="days-until">0</strong>
+                <span id="countdown-label">dias</span>
+              </div>
+              <p id="countdown-copy">para o próximo 19 de julho</p>
+              <div class="progress-track" aria-hidden="true">
+                <span id="year-progress"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-card glass-card reveal" style="--delay: 0.24s">
+            <div class="timeline-heading">
+              <div>
+                <p class="eyebrow">Próximos capítulos</p>
+                <h2>Datas que vamos celebrar</h2>
+              </div>
+              <span class="heart-mark" aria-hidden="true"></span>
+            </div>
+            <ol id="upcoming-list" class="timeline-list" aria-live="polite"></ol>
+          </article>
+        </section>
+      </div>
+
+      <footer class="reveal" style="--delay: 0.3s">
         <p>Feito para guardar o tempo que importa.</p>
         <p id="footer-couple-name">Nós dois</p>
       </footer>
